@@ -1,0 +1,30 @@
+{
+  "model_name": "TF-IDF (Word + Char) + Logistic Regression",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-23T06:19:21.234638+00:00",
+  "dataset_path": "dataset/telugushield_dataset.csv",
+  "dataset_size": 240,
+  "splits": {
+    "train": 168,
+    "validation": 36,
+    "test": 36
+  },
+  "best_regularization_C": 0.5,
+  "validation_macro_f1": 0.9154,
+  "supported_languages": [
+    "Telugu",
+    "Roman Telugu",
+    "English",
+    "Mixed"
+  ],
+  "classes": [
+    "SAFE",
+    "SCAM",
+    "SUSPICIOUS"
+  ],
+  "limitations": [
+    "Trained on a starter dataset of 240 manually authored synthetic examples.",
+    "Classifier scores represent softmax/logistic scores, not calibrated real-world fraud probabilities.",
+    "Heuristic language detector is rule-based rather than a learned language ID model."
+  ]
+}

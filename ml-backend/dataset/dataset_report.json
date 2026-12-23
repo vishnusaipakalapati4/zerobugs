@@ -1,0 +1,34 @@
+{
+  "total_examples": 240,
+  "duplicates_removed": 0,
+  "label_distribution": {
+    "SAFE": 80,
+    "SUSPICIOUS": 80,
+    "SCAM": 80
+  },
+  "language_distribution": {
+    "Telugu": 60,
+    "Roman Telugu": 60,
+    "English": 60,
+    "Mixed": 60
+  },
+  "language_by_label": {
+    "English::SAFE": 20,
+    "English::SCAM": 20,
+    "English::SUSPICIOUS": 20,
+    "Mixed::SAFE": 20,
+    "Mixed::SCAM": 20,
+    "Mixed::SUSPICIOUS": 20,
+    "Roman Telugu::SAFE": 20,
+    "Roman Telugu::SCAM": 20,
+    "Roman Telugu::SUSPICIOUS": 20,
+    "Telugu::SAFE": 20,
+    "Telugu::SCAM": 20,
+    "Telugu::SUSPICIOUS": 20
+  },
+  "source_composition": {
+    "synthetic_manually_authored": 240,
+    "externally_sourced": 0,
+    "external_dataset_notes": "Searched public corpora (including UCI SMS Spam Collection [CC BY 4.0], which is English-only binary ham/spam). Because no open-licensed 3-class (SAFE/SUSPICIOUS/SCAM) dataset covering Telugu Unicode, Roman Telugu, English, and Telugu-English code-mixed scams was available, this starter dataset uses manually authored synthetic illustrative examples without private conversations or real banking credentials."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "evaluation_status": "preliminary_synthetic_starter_dataset",
+  "test_samples": 36,
+  "overall": {
+    "accuracy": 0.9444,
+    "macro_precision": 0.9524,
+    "macro_recall": 0.9444,
+    "macro_f1": 0.9454,
+    "scam_recall": 1.0
+  },
+  "per_class": {
+    "SAFE": {
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1_score": 0.9565,
+      "support": 12
+    },
+    "SUSPICIOUS": {
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1_score": 0.9565,
+      "support": 12
+    },
+    "SCAM": {
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1_score": 0.9231,
+      "support": 12
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "SAFE",
+      "SUSPICIOUS",
+      "SCAM"
+    ],
+    "matrix": [
+      [
+        11,
+        0,
+        1
+      ],
+      [
+        0,
+        11,
+        1
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "language_wise": {
+    "Telugu": {
+      "support": 9,
+      "accuracy": 0.8889,
+      "macro_f1": 0.8857,
+      "scam_recall": 1.0
+    },
+    "Roman Telugu": {
+      "support": 9,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "scam_recall": 1.0
+    },
+    "English": {
+      "support": 9,
+      "accuracy": 0.8889,
+      "macro_f1": 0.8857,
+      "scam_recall": 1.0
+    },
+    "Mixed": {
+      "support": 9,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "scam_recall": 1.0
+    }
+  },
+  "limitations": "Evaluated on a small held-out split of manually authored synthetic starter examples. Scores are preliminary and should not be interpreted as production-scale generalization."
+}
